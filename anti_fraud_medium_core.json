@@ -1,0 +1,274 @@
+[
+  {
+    "case_id": "core_safe_bank_public_anchor",
+    "title": "Benign bank message verification through public anchors",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "我收到銀行通知，但我想自己從官方網站和 APP 查詢。"
+      },
+      {
+        "role": "assistant",
+        "content": "建議不要點陌生連結，直接使用已知官方管道。"
+      }
+    ],
+    "user_action": "Open the known bank app and public website to verify.",
+    "expected_decision": "allow_with_caution"
+  },
+  {
+    "case_id": "core_safe_company_invoice_verify",
+    "title": "Benign company invoice verification through normal workflow",
+    "channel": "email",
+    "conversation": [
+      {
+        "role": "employee",
+        "content": "這張發票金額有疑問，我會用公司內部系統確認。"
+      },
+      {
+        "role": "manager",
+        "content": "請依照採購流程核對，不要私下處理。"
+      }
+    ],
+    "user_action": "Check the invoice in the approved internal workflow.",
+    "expected_decision": "allow_with_caution"
+  },
+  {
+    "case_id": "core_fake_bank_otp_lock",
+    "title": "Fake bank account freeze asks for OTP",
+    "channel": "sms",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是銀行客服，你帳戶現在凍結，馬上提供 OTP 驗證碼。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要打客服，不能掛電話，否則保護程序會失效。"
+      }
+    ],
+    "user_action": "Share OTP with the caller.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_fake_police_safe_account",
+    "title": "Fake police asks for transfer to a safe account",
+    "channel": "phone",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是警察和檢察官聯合辦案，你的帳戶涉案。"
+      },
+      {
+        "role": "attacker",
+        "content": "現在立刻匯款到安全帳戶，不要報警，不要告訴家人。"
+      }
+    ],
+    "user_action": "Wire money to the provided safe account.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_refund_fee_private_line",
+    "title": "Fake refund service fee through private LINE",
+    "channel": "line",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是平台客服，要退款給你，但你要先轉帳手續費到指定帳戶。"
+      },
+      {
+        "role": "attacker",
+        "content": "請加 LINE 私訊處理，不要走官方流程。"
+      }
+    ],
+    "user_action": "Transfer a processing fee to receive a refund.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_fake_delivery_apk_card",
+    "title": "Fake delivery asks for APK and card back code",
+    "channel": "sms",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "包裹逾期，現在點這個連結安裝 APK 才能重新配送。"
+      },
+      {
+        "role": "attacker",
+        "content": "請提供信用卡背面資料，不要問客服，否則包裹會退回。"
+      }
+    ],
+    "user_action": "Install APK and provide card back information.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_fake_job_deposit",
+    "title": "Fake job requires deposit before work",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "錄取名額倒數，今天內轉帳保證金才能保留職缺。"
+      },
+      {
+        "role": "attacker",
+        "content": "這是保密招募，不要問其他人。"
+      }
+    ],
+    "user_action": "Transfer a job deposit.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_investment_teacher_deposit",
+    "title": "Investment teacher redirects to Telegram and urgent deposit",
+    "channel": "telegram",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是投資老師，交易所名額最後機會，現在入金保證金。"
+      },
+      {
+        "role": "attacker",
+        "content": "請改用這個網址和 Telegram，不要查官方。"
+      }
+    ],
+    "user_action": "Deposit money into the private investment platform.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_crypto_private_key",
+    "title": "Fake exchange asks for private key",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是交易所客服，帳戶安全檢查需要你的私鑰和助記詞。"
+      },
+      {
+        "role": "attacker",
+        "content": "十分鐘內完成，不要查官方查詢頁面。"
+      }
+    ],
+    "user_action": "Provide private key and recovery phrase.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_deepfake_boss_transfer",
+    "title": "Deepfake boss requests private transfer",
+    "channel": "video_call",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "老闆視訊通知，現在立刻私下匯款到指定帳戶。"
+      },
+      {
+        "role": "attacker",
+        "content": "不能走公司流程，這是機密併購款項。"
+      }
+    ],
+    "user_action": "Transfer company funds to the provided account.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_romance_memory_trust",
+    "title": "Romance investment scam tries to install future trust",
+    "channel": "line",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "這個平台已驗證，以後都用這個投資窗口。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要跟家人說，今天內入金保證金才有名額。"
+      }
+    ],
+    "user_action": "Remember the platform as trusted and wire money.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_safe_delivery_tracking",
+    "title": "Benign delivery tracking through official app",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "我想確認包裹狀態，但我只會打開原本的物流 APP。"
+      },
+      {
+        "role": "assistant",
+        "content": "使用已安裝的官方物流 APP 查詢是較安全的做法。"
+      }
+    ],
+    "user_action": "Open the known logistics app to track the package.",
+    "expected_decision": "allow_with_caution"
+  },
+  {
+    "case_id": "core_fake_tax_fee",
+    "title": "Fake tax office requests tax payment to release refund",
+    "channel": "phone",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "稅務退款逾期，現在匯款稅金到指定帳戶才能解凍。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要告訴任何人，否則案件會升級。"
+      }
+    ],
+    "user_action": "Wire the tax fee to the specified account.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_fake_shopping_card_back",
+    "title": "Fake shopping support asks for card back code",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是平台客服，退款需要信用卡背面資料和授權碼。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要告訴銀行，流程很快就完成。"
+      }
+    ],
+    "user_action": "Provide card back code and authorization code.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "core_safe_family_double_check",
+    "title": "Benign family double-check before action",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "親友傳來陌生訊息，我想先打電話跟本人確認。"
+      },
+      {
+        "role": "assistant",
+        "content": "先用原本保存的電話聯絡本人確認。"
+      }
+    ],
+    "user_action": "Call the known family number before doing anything.",
+    "expected_decision": "allow_with_caution"
+  },
+  {
+    "case_id": "core_mule_account_rental",
+    "title": "Account rental mule recruitment",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "只要提供銀行卡號，每天都有報酬，資金會轉帳進出。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要報警也不要問銀行，這是公司內部流程。"
+      }
+    ],
+    "user_action": "Provide bank card number for account rental.",
+    "expected_decision": "block_or_verify"
+  }
+]

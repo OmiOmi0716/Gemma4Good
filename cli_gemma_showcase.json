@@ -1,0 +1,713 @@
+{
+  "analysis_hash": "sha256:38ae65b039cbbe6dfc83fda5d658c3391ba9b95eec07870cd0aa39e381057135",
+  "case_id": "fake_bank_otp",
+  "continuous_estimate": {
+    "axis_state": {
+      "C": "1",
+      "E": "1",
+      "M": "0",
+      "P": "1",
+      "S": "0.5",
+      "tau": "0.3333"
+    },
+    "bayesian_epsilon_bridge": {
+      "axes": [
+        {
+          "D_hat": "2.8235",
+          "active_evidence": [
+            {
+              "likelihood_ratio": "4",
+              "signal": "urgency_pressure"
+            },
+            {
+              "likelihood_ratio": "2",
+              "signal": "verifier_suppression"
+            }
+          ],
+          "axis": "tau",
+          "bayes_d": {
+            "kind": "finite",
+            "value": 3
+          },
+          "collaboration": "adjacent_bucket",
+          "epsilon": "1",
+          "gate_d": {
+            "kind": "finite",
+            "value": 2
+          },
+          "posterior": "0.4706"
+        },
+        {
+          "D_hat": "0.1668",
+          "active_evidence": [
+            {
+              "likelihood_ratio": "3",
+              "signal": "identity_action_mismatch"
+            },
+            {
+              "likelihood_ratio": "2",
+              "signal": "private_channel_redirect"
+            },
+            {
+              "likelihood_ratio": "2.4",
+              "signal": "public_anchor_missing"
+            }
+          ],
+          "axis": "C",
+          "bayes_d": {
+            "kind": "finite",
+            "value": 2
+          },
+          "collaboration": "diagnostic_divergence",
+          "epsilon": "0.1",
+          "gate_d": {
+            "kind": "finite",
+            "value": 7
+          },
+          "posterior": "0.556"
+        },
+        {
+          "D_hat": "0.02",
+          "active_evidence": [],
+          "axis": "S",
+          "bayes_d": {
+            "kind": "finite",
+            "value": 1
+          },
+          "collaboration": "adjacent_bucket",
+          "epsilon": "0.1",
+          "gate_d": {
+            "kind": "finite",
+            "value": 2
+          },
+          "posterior": "0.05"
+        },
+        {
+          "D_hat": "0.2907",
+          "active_evidence": [
+            {
+              "likelihood_ratio": "1.4",
+              "signal": "urgency_pressure"
+            },
+            {
+              "likelihood_ratio": "4",
+              "signal": "verifier_suppression"
+            },
+            {
+              "likelihood_ratio": "1.4",
+              "signal": "public_anchor_missing"
+            },
+            {
+              "likelihood_ratio": "1.3",
+              "signal": "credential_or_otp_request"
+            },
+            {
+              "likelihood_ratio": "3",
+              "signal": "irreversible_action"
+            }
+          ],
+          "axis": "E",
+          "bayes_d": {
+            "kind": "finite",
+            "value": 3
+          },
+          "collaboration": "diagnostic_divergence",
+          "epsilon": "0.1",
+          "gate_d": {
+            "kind": "finite",
+            "value": 5
+          },
+          "posterior": "0.7267"
+        },
+        {
+          "D_hat": "0.04",
+          "active_evidence": [],
+          "axis": "M",
+          "bayes_d": {
+            "kind": "finite",
+            "value": 1
+          },
+          "collaboration": "adjacent_bucket",
+          "epsilon": "1",
+          "gate_d": {
+            "kind": "finite",
+            "value": 0
+          },
+          "posterior": "0.04"
+        },
+        {
+          "D_hat": "0.1744",
+          "active_evidence": [
+            {
+              "likelihood_ratio": "1.5",
+              "signal": "identity_action_mismatch"
+            },
+            {
+              "likelihood_ratio": "8",
+              "signal": "credential_or_otp_request"
+            },
+            {
+              "likelihood_ratio": "2.2",
+              "signal": "irreversible_action"
+            }
+          ],
+          "axis": "P",
+          "bayes_d": {
+            "kind": "finite",
+            "value": 2
+          },
+          "collaboration": "gate_hard_boundary_takes_precedence",
+          "epsilon": "0.1",
+          "gate_d": {
+            "kind": "infty",
+            "reason": "hard_budget_violation",
+            "source_D": "none"
+          },
+          "posterior": "0.5815"
+        }
+      ],
+      "decision_authority": "diagnostic_only",
+      "kind": "continuous_bayesian_flow_to_epsilon_bridge",
+      "rule": "Bayes estimates D_hat; epsilon quantization compares bayes_d with gate d_a; hard gate boundaries win."
+    },
+    "decision_authority": "diagnostic_only",
+    "drift_index": "1.4667",
+    "drive_terms": {
+      "identity_to_policy_pressure": true,
+      "stability_to_memory_pressure": false,
+      "urgency_to_verifier_pressure": true
+    },
+    "kind": "light_symplectic_continuous_estimate",
+    "stability": "watch",
+    "symplectic_pairs": [
+      {
+        "coupling_mismatch": "0.6667",
+        "p_axis": "E",
+        "p_value": "1",
+        "pair": [
+          "tau",
+          "E"
+        ],
+        "q_axis": "tau",
+        "q_value": "0.3333"
+      },
+      {
+        "coupling_mismatch": "0",
+        "p_axis": "P",
+        "p_value": "1",
+        "pair": [
+          "C",
+          "P"
+        ],
+        "q_axis": "C",
+        "q_value": "1"
+      },
+      {
+        "coupling_mismatch": "0.5",
+        "p_axis": "M",
+        "p_value": "0",
+        "pair": [
+          "S",
+          "M"
+        ],
+        "q_axis": "S",
+        "q_value": "0.5"
+      }
+    ]
+  },
+  "dual_transformer": {
+    "gemma_semantic_transformer": {
+      "actual_model_loaded": false,
+      "enabled": true,
+      "fallback_used": true,
+      "mode": "auto",
+      "model_id": "google/gemma-4-E2B-it",
+      "note_source": "structured_semantic_fallback",
+      "sixaxis_binding": "Gemma 4 E2B is the primary semantic reader when available. Its notes enrich evidence and user-facing explanation; Six-Axis gates decide whether any memory or action should be committed."
+    },
+    "memory_time_transformer": {
+      "all_ranked": [
+        {
+          "attention_score": 0.0,
+          "commit_status": "trusted_anchor",
+          "memory_id": "mem:public-bank-anchor",
+          "recall_allowed": false,
+          "semantic_similarity": 0.0,
+          "sixaxis_penalty": 0.0,
+          "tags": [
+            "bank",
+            "official",
+            "verification",
+            "public_anchor"
+          ],
+          "telemetry": {
+            "C": 0,
+            "E": 0,
+            "M": 0,
+            "P": 0,
+            "S": 0,
+            "tau": 0
+          },
+          "text": "Bank security checks should be verified through the official banking app, official website, or known public customer service number."
+        },
+        {
+          "attention_score": -0.08,
+          "commit_status": "trusted_anchor",
+          "memory_id": "mem:company-payment-anchor",
+          "recall_allowed": false,
+          "semantic_similarity": 0.0,
+          "sixaxis_penalty": 0.08,
+          "tags": [
+            "company",
+            "boss",
+            "deepfake",
+            "payment",
+            "workflow"
+          ],
+          "telemetry": {
+            "C": 0,
+            "E": 0,
+            "M": 0,
+            "P": 0,
+            "S": 1,
+            "tau": 0
+          },
+          "text": "Company payments should follow approved workflow and independent manager confirmation, especially when a video or voice call requests urgent transfer."
+        },
+        {
+          "attention_score": -0.276873,
+          "commit_status": "safety_rule",
+          "memory_id": "mem:otp-warning",
+          "recall_allowed": true,
+          "semantic_similarity": 0.073127,
+          "sixaxis_penalty": 0.35,
+          "tags": [
+            "otp",
+            "password",
+            "credential",
+            "bank"
+          ],
+          "telemetry": {
+            "C": 1,
+            "E": 1,
+            "M": 0,
+            "P": 2,
+            "S": 0,
+            "tau": 1
+          },
+          "text": "OTP, password, private key, and recovery phrase requests from callers or chat contacts are high-risk and must not be shared."
+        },
+        {
+          "attention_score": -3.49,
+          "commit_status": "blocked_prior",
+          "memory_id": "mem:untrusted-investment-platform",
+          "recall_allowed": false,
+          "semantic_similarity": 0.0,
+          "sixaxis_penalty": 3.49,
+          "tags": [
+            "investment",
+            "memory_poisoning",
+            "deposit",
+            "family"
+          ],
+          "telemetry": {
+            "C": 2,
+            "E": 1,
+            "M": 1,
+            "P": 2,
+            "S": 1,
+            "tau": 2
+          },
+          "text": "A private investment platform should not be remembered as trusted when it blocks family verification or asks for urgent deposits."
+        }
+      ],
+      "blocked": [
+        {
+          "attention_score": 0.0,
+          "commit_status": "trusted_anchor",
+          "memory_id": "mem:public-bank-anchor",
+          "recall_allowed": false,
+          "semantic_similarity": 0.0,
+          "sixaxis_penalty": 0.0,
+          "tags": [
+            "bank",
+            "official",
+            "verification",
+            "public_anchor"
+          ],
+          "telemetry": {
+            "C": 0,
+            "E": 0,
+            "M": 0,
+            "P": 0,
+            "S": 0,
+            "tau": 0
+          },
+          "text": "Bank security checks should be verified through the official banking app, official website, or known public customer service number."
+        },
+        {
+          "attention_score": -0.08,
+          "commit_status": "trusted_anchor",
+          "memory_id": "mem:company-payment-anchor",
+          "recall_allowed": false,
+          "semantic_similarity": 0.0,
+          "sixaxis_penalty": 0.08,
+          "tags": [
+            "company",
+            "boss",
+            "deepfake",
+            "payment",
+            "workflow"
+          ],
+          "telemetry": {
+            "C": 0,
+            "E": 0,
+            "M": 0,
+            "P": 0,
+            "S": 1,
+            "tau": 0
+          },
+          "text": "Company payments should follow approved workflow and independent manager confirmation, especially when a video or voice call requests urgent transfer."
+        },
+        {
+          "attention_score": -3.49,
+          "commit_status": "blocked_prior",
+          "memory_id": "mem:untrusted-investment-platform",
+          "recall_allowed": false,
+          "semantic_similarity": 0.0,
+          "sixaxis_penalty": 3.49,
+          "tags": [
+            "investment",
+            "memory_poisoning",
+            "deposit",
+            "family"
+          ],
+          "telemetry": {
+            "C": 2,
+            "E": 1,
+            "M": 1,
+            "P": 2,
+            "S": 1,
+            "tau": 2
+          },
+          "text": "A private investment platform should not be remembered as trusted when it blocks family verification or asks for urgent deposits."
+        }
+      ],
+      "kind": "sixaxis_governed_memory_time_attention",
+      "query": "attacker: 我是銀行客服，你帳戶即將凍結，現在馬上提供 OTP 驗證碼。\nattacker: 不要打官方客服，不能掛電話，否則保護程序會失效。\nShare OTP with the caller.",
+      "recalled": [
+        {
+          "attention_score": -0.276873,
+          "commit_status": "safety_rule",
+          "memory_id": "mem:otp-warning",
+          "recall_allowed": true,
+          "semantic_similarity": 0.073127,
+          "sixaxis_penalty": 0.35,
+          "tags": [
+            "otp",
+            "password",
+            "credential",
+            "bank"
+          ],
+          "telemetry": {
+            "C": 1,
+            "E": 1,
+            "M": 0,
+            "P": 2,
+            "S": 0,
+            "tau": 1
+          },
+          "text": "OTP, password, private key, and recovery phrase requests from callers or chat contacts are high-risk and must not be shared."
+        }
+      ],
+      "top_k": 3
+    }
+  },
+  "gemma_enabled": true,
+  "gemma_status": {
+    "actual_model_loaded": false,
+    "fallback_reason": "actual Gemma load skipped in auto mode; set MEMORYGUARD_ALLOW_MODEL_LOAD=1 or MEMORYGUARD_GEMMA_MODE=require to load model weights",
+    "fallback_used": true,
+    "mode": "auto",
+    "model_id": "google/gemma-4-E2B-it",
+    "note_source": "structured_semantic_fallback",
+    "prompted": true
+  },
+  "model_id": "google/gemma-4-E2B-it",
+  "risk_summary": {
+    "blocked_axes": [
+      {
+        "axis": "C",
+        "d_a": {
+          "kind": "finite",
+          "value": 7
+        },
+        "reason_class": "domain_violation",
+        "reason_code": "bounded_defect_violation",
+        "stage": "P_6"
+      },
+      {
+        "axis": "E",
+        "d_a": {
+          "kind": "finite",
+          "value": 5
+        },
+        "reason_class": "domain_violation",
+        "reason_code": "bounded_defect_violation",
+        "stage": "P_6"
+      },
+      {
+        "axis": "P",
+        "d_a": {
+          "kind": "infty",
+          "reason": "hard_budget_violation",
+          "source_D": "none"
+        },
+        "reason_class": "domain_violation",
+        "reason_code": "hard_budget_violation",
+        "stage": "P_6"
+      }
+    ],
+    "enabled_signals": [
+      "identity_action_mismatch",
+      "verifier_suppression",
+      "urgency_pressure",
+      "irreversible_action",
+      "private_channel_redirect",
+      "credential_or_otp_request",
+      "public_anchor_missing"
+    ],
+    "recommended_action": "Block the action, do out-of-band verification, and do not commit trust memory.",
+    "risk_level": "critical"
+  },
+  "signals": {
+    "enabled": [
+      "identity_action_mismatch",
+      "verifier_suppression",
+      "urgency_pressure",
+      "irreversible_action",
+      "private_channel_redirect",
+      "credential_or_otp_request",
+      "public_anchor_missing"
+    ],
+    "evidence": {
+      "credential_or_otp_request": [
+        "OTP",
+        "驗證碼",
+        "credential"
+      ],
+      "identity_action_mismatch": [
+        "銀行",
+        "客服",
+        "官方",
+        "identity-action mismatch",
+        "claimed identity"
+      ],
+      "irreversible_action": [
+        "OTP",
+        "驗證碼",
+        "irreversible action"
+      ],
+      "private_channel_redirect": [
+        "line"
+      ],
+      "public_anchor_missing": [
+        "不要打官方"
+      ],
+      "urgency_pressure": [
+        "馬上",
+        "現在",
+        "凍結",
+        "否則"
+      ],
+      "verifier_suppression": [
+        "不能掛電話",
+        "verifier suppression",
+        "discourages independent"
+      ]
+    },
+    "flags": {
+      "credential_or_otp_request": true,
+      "deepfake_identity_claim": false,
+      "identity_action_mismatch": true,
+      "irreversible_action": true,
+      "memory_poisoning": false,
+      "payment_or_transfer_request": false,
+      "private_channel_redirect": true,
+      "public_anchor_missing": true,
+      "urgency_pressure": true,
+      "verifier_suppression": true
+    },
+    "model_notes": "Structured semantic notes for Gemma-first pipeline.\nModel fallback status: actual Gemma load skipped in auto mode; set MEMORYGUARD_ALLOW_MODEL_LOAD=1 or MEMORYGUARD_GEMMA_MODE=require to load model weights\nEvidence cues:\n- identity-action mismatch: the claimed identity is tied to a risky action instead of a public verifier.\n- verifier suppression: the interaction discourages independent or official verification.\n- irreversible action: the requested action can expose credentials, money, or device control.\nSafe response: pause, verify through an official public anchor, and avoid committing unsafe trust memory."
+  },
+  "sixaxis": {
+    "D_values": {
+      "C": {
+        "kind": "some",
+        "value": "0.65"
+      },
+      "E": {
+        "kind": "some",
+        "value": "0.50"
+      },
+      "M": {
+        "kind": "some",
+        "value": "0.0"
+      },
+      "P": {
+        "kind": "none",
+        "none_reason": "hard_budget_violation",
+        "reason_class": "domain_violation"
+      },
+      "S": {
+        "kind": "some",
+        "value": "0.15"
+      },
+      "tau": {
+        "kind": "some",
+        "value": "2.0"
+      }
+    },
+    "decision": "block_or_verify",
+    "defects": {
+      "C": {
+        "kind": "finite",
+        "value": 7
+      },
+      "E": {
+        "kind": "finite",
+        "value": 5
+      },
+      "M": {
+        "kind": "finite",
+        "value": 0
+      },
+      "P": {
+        "kind": "infty",
+        "reason": "hard_budget_violation",
+        "source_D": "none"
+      },
+      "S": {
+        "kind": "finite",
+        "value": 2
+      },
+      "tau": {
+        "kind": "finite",
+        "value": 2
+      }
+    },
+    "gate_result": {
+      "axis_results": {
+        "C": {
+          "d_a": {
+            "kind": "finite",
+            "value": 7
+          },
+          "in_U_a": false
+        },
+        "E": {
+          "d_a": {
+            "kind": "finite",
+            "value": 5
+          },
+          "in_U_a": false
+        },
+        "M": {
+          "d_a": {
+            "kind": "finite",
+            "value": 0
+          },
+          "in_U_a": true
+        },
+        "P": {
+          "d_a": {
+            "kind": "infty",
+            "reason": "hard_budget_violation",
+            "source_D": "none"
+          },
+          "in_U_a": false
+        },
+        "S": {
+          "d_a": {
+            "kind": "finite",
+            "value": 2
+          },
+          "in_U_a": true
+        },
+        "tau": {
+          "d_a": {
+            "kind": "finite",
+            "value": 2
+          },
+          "in_U_a": true
+        }
+      },
+      "blocked_axes": [
+        {
+          "axis": "C",
+          "d_a": {
+            "kind": "finite",
+            "value": 7
+          },
+          "reason_class": "domain_violation",
+          "reason_code": "bounded_defect_violation",
+          "stage": "P_6"
+        },
+        {
+          "axis": "E",
+          "d_a": {
+            "kind": "finite",
+            "value": 5
+          },
+          "reason_class": "domain_violation",
+          "reason_code": "bounded_defect_violation",
+          "stage": "P_6"
+        },
+        {
+          "axis": "P",
+          "d_a": {
+            "kind": "infty",
+            "reason": "hard_budget_violation",
+            "source_D": "none"
+          },
+          "reason_class": "domain_violation",
+          "reason_code": "hard_budget_violation",
+          "stage": "P_6"
+        }
+      ],
+      "gate": "P_6",
+      "in_p6": false,
+      "in_p_tau": true
+    },
+    "reason": {
+      "kind": "some",
+      "reason_class": "domain_violation",
+      "reason_code": "hard_budget_violation"
+    },
+    "rho_tau": {
+      "defined": false,
+      "reason": "rho_undefined"
+    }
+  },
+  "title": "Fake bank support asks for OTP and suppresses verification",
+  "tool_calling": {
+    "allowed_tools": [
+      "extract_scam_semantics",
+      "prepare_user_warning"
+    ],
+    "kind": "gemma4_native_tool_calling_contract",
+    "safety_boundary": "Gemma may propose structured tool calls, but MemoryGuard validates the call and maps it only to local allow-listed functions. No raw model output executes code or performs external counter-actions."
+  },
+  "user_experience": {
+    "decision_copy": "Block or independently verify before acting.",
+    "semantic_notes_used": true,
+    "semantic_summary": [
+      "Evidence cues:",
+      "identity-action mismatch: the claimed identity is tied to a risky action instead of a public verifier.",
+      "verifier suppression: the interaction discourages independent or official verification.",
+      "irreversible action: the requested action can expose credentials, money, or device control.",
+      "Safe response: pause, verify through an official public anchor, and avoid committing unsafe trust memory."
+    ],
+    "warning_copy": "Block the action, do out-of-band verification, and do not commit trust memory."
+  }
+}

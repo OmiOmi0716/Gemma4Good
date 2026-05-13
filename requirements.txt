@@ -1,0 +1,6 @@
+# Core demo uses Python standard library only.
+#
+# Optional for actual Gemma 4 E2B semantic model loading:
+# transformers
+# accelerate
+# torch

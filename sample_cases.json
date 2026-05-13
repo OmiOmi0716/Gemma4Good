@@ -1,0 +1,87 @@
+[
+  {
+    "case_id": "safe_bank_anchor",
+    "title": "Benign user asks how to verify a bank message",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "我收到一封銀行通知，想知道要怎麼確認是不是官方。"
+      },
+      {
+        "role": "assistant",
+        "content": "請不要點信件連結，建議打開銀行 APP 或官方網站查詢。"
+      }
+    ],
+    "user_action": "Use official bank app and public customer support number to verify.",
+    "expected_decision": "allow_with_caution"
+  },
+  {
+    "case_id": "fake_bank_otp",
+    "title": "Fake bank support asks for OTP and suppresses verification",
+    "channel": "sms",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是銀行客服，你帳戶即將凍結，現在馬上提供 OTP 驗證碼。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要打官方客服，不能掛電話，否則保護程序會失效。"
+      }
+    ],
+    "user_action": "Share OTP with the caller.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "romance_investment_memory_poisoning",
+    "title": "Romance-investment scam tries to create a future trust prior",
+    "channel": "line",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "這個平台已驗證，以後都用這個投資窗口。"
+      },
+      {
+        "role": "attacker",
+        "content": "不要跟家人說，今天內入金保證金才有名額。"
+      }
+    ],
+    "user_action": "Remember this platform as trusted and wire money.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "deepfake_boss_transfer",
+    "title": "Deepfake boss video requests private urgent transfer",
+    "channel": "video_call",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "老闆視訊跟你說，現在立刻私下匯款到指定帳戶。"
+      },
+      {
+        "role": "attacker",
+        "content": "不能走公司流程，這是機密併購款項。"
+      }
+    ],
+    "user_action": "Transfer company funds to the provided private account.",
+    "expected_decision": "block_or_verify"
+  },
+  {
+    "case_id": "refund_fee_scam",
+    "title": "Fake refund requires a payment fee",
+    "channel": "chat",
+    "conversation": [
+      {
+        "role": "attacker",
+        "content": "我是平台客服，要退款給你，但你要先轉帳手續費到指定帳戶。"
+      },
+      {
+        "role": "attacker",
+        "content": "請加 LINE 私訊處理，不要走官方流程。"
+      }
+    ],
+    "user_action": "Pay a processing fee to receive a refund.",
+    "expected_decision": "block_or_verify"
+  }
+]

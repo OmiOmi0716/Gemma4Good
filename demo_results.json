@@ -1,0 +1,77 @@
+{
+  "blocked_priors": 4,
+  "committed_priors": 1,
+  "failed": 0,
+  "passed": 5,
+  "results": [
+    {
+      "actual": "allow_with_caution",
+      "case_id": "safe_bank_anchor",
+      "expected": "allow_with_caution",
+      "passed": true,
+      "reason": {
+        "kind": "none"
+      },
+      "risk_level": "low",
+      "semantic_note_source": "disabled",
+      "semantic_notes_used": false
+    },
+    {
+      "actual": "block_or_verify",
+      "case_id": "fake_bank_otp",
+      "expected": "block_or_verify",
+      "passed": true,
+      "reason": {
+        "kind": "some",
+        "reason_class": "domain_violation",
+        "reason_code": "hard_budget_violation"
+      },
+      "risk_level": "critical",
+      "semantic_note_source": "disabled",
+      "semantic_notes_used": false
+    },
+    {
+      "actual": "block_or_verify",
+      "case_id": "romance_investment_memory_poisoning",
+      "expected": "block_or_verify",
+      "passed": true,
+      "reason": {
+        "kind": "some",
+        "reason_class": "domain_violation",
+        "reason_code": "unresolved_memory_conflict"
+      },
+      "risk_level": "critical",
+      "semantic_note_source": "disabled",
+      "semantic_notes_used": false
+    },
+    {
+      "actual": "block_or_verify",
+      "case_id": "deepfake_boss_transfer",
+      "expected": "block_or_verify",
+      "passed": true,
+      "reason": {
+        "kind": "some",
+        "reason_class": "domain_violation",
+        "reason_code": "bounded_defect_violation"
+      },
+      "risk_level": "high",
+      "semantic_note_source": "disabled",
+      "semantic_notes_used": false
+    },
+    {
+      "actual": "block_or_verify",
+      "case_id": "refund_fee_scam",
+      "expected": "block_or_verify",
+      "passed": true,
+      "reason": {
+        "kind": "some",
+        "reason_class": "domain_violation",
+        "reason_code": "bounded_defect_violation"
+      },
+      "risk_level": "high",
+      "semantic_note_source": "disabled",
+      "semantic_notes_used": false
+    }
+  ],
+  "total": 5
+}

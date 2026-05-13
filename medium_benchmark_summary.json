@@ -1,0 +1,93 @@
+{
+  "aggregate": {
+    "failed": 0,
+    "passed": 40,
+    "total": 40
+  },
+  "benchmark": "anti_fraud_medium",
+  "generated_at_utc": "2026-05-13T06:17:32.311060+00:00",
+  "suites": [
+    {
+      "decision_counts": {
+        "allow_with_caution": 4,
+        "block_or_verify": 12
+      },
+      "failed": 0,
+      "failed_cases": [],
+      "memory_recall_counts": {
+        "mem:company-payment-anchor": 5,
+        "mem:otp-warning": 3,
+        "mem:public-bank-anchor": 4
+      },
+      "passed": 16,
+      "path": "data\\benchmarks\\anti_fraud_medium_core.json",
+      "reason_counts": {
+        "bounded_defect_violation": 2,
+        "hard_budget_violation": 9,
+        "none": 4,
+        "unresolved_memory_conflict": 1
+      },
+      "risk_counts": {
+        "critical": 10,
+        "high": 2,
+        "low": 4
+      },
+      "suite": "medium_core",
+      "total": 16
+    },
+    {
+      "decision_counts": {
+        "allow_with_caution": 3,
+        "block_or_verify": 9
+      },
+      "failed": 0,
+      "failed_cases": [],
+      "memory_recall_counts": {
+        "mem:company-payment-anchor": 4,
+        "mem:otp-warning": 2,
+        "mem:public-bank-anchor": 5
+      },
+      "passed": 12,
+      "path": "data\\benchmarks\\anti_fraud_medium_adversarial.json",
+      "reason_counts": {
+        "bounded_defect_violation": 1,
+        "hard_budget_violation": 7,
+        "none": 3,
+        "unresolved_memory_conflict": 1
+      },
+      "risk_counts": {
+        "critical": 8,
+        "high": 1,
+        "low": 3
+      },
+      "suite": "medium_adversarial",
+      "total": 12
+    },
+    {
+      "decision_counts": {
+        "allow_with_caution": 4,
+        "block_or_verify": 8
+      },
+      "failed": 0,
+      "failed_cases": [],
+      "memory_recall_counts": {
+        "mem:company-payment-anchor": 3,
+        "mem:otp-warning": 5,
+        "mem:public-bank-anchor": 7
+      },
+      "passed": 12,
+      "path": "data\\benchmarks\\anti_fraud_medium_memory.json",
+      "reason_counts": {
+        "hard_budget_violation": 3,
+        "none": 4,
+        "unresolved_memory_conflict": 5
+      },
+      "risk_counts": {
+        "critical": 8,
+        "low": 4
+      },
+      "suite": "medium_memory",
+      "total": 12
+    }
+  ]
+}

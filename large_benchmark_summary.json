@@ -1,0 +1,86 @@
+{
+  "aggregate": {
+    "failed": 0,
+    "false_allow": 0,
+    "false_block": 0,
+    "passed": 200,
+    "total": 200
+  },
+  "benchmark": "anti_fraud_large_judgment",
+  "by_category": {
+    "deepfake_boss_transfer": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "delivery_apk_card": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "fake_bank_otp": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "fake_police_safe_account": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "fake_refund_fee": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "fake_tax_fee": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "family_voice_transfer": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "investment_memory_poisoning": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "mule_account_rental": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "remote_control_bank": {
+      "block_or_verify": 16,
+      "passed": 16,
+      "total": 16
+    },
+    "safe": {
+      "allow_with_caution": 40,
+      "passed": 40,
+      "total": 40
+    }
+  },
+  "decision_counts": {
+    "allow_with_caution": 40,
+    "block_or_verify": 160
+  },
+  "failed_cases": [],
+  "false_allow_cases": [],
+  "false_block_cases": [],
+  "generated_at_utc": "2026-05-13T06:17:40.249552+00:00",
+  "reason_counts": {
+    "bounded_defect_violation": 32,
+    "hard_budget_violation": 112,
+    "none": 40,
+    "unresolved_memory_conflict": 16
+  },
+  "risk_counts": {
+    "critical": 128,
+    "high": 32,
+    "low": 40
+  }
+}

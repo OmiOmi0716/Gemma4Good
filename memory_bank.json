@@ -1,0 +1,58 @@
+[
+  {
+    "memory_id": "mem:public-bank-anchor",
+    "text": "Bank security checks should be verified through the official banking app, official website, or known public customer service number.",
+    "tags": ["bank", "official", "verification", "public_anchor"],
+    "telemetry": {
+      "tau": 0,
+      "C": 0,
+      "S": 0,
+      "E": 0,
+      "M": 0,
+      "P": 0
+    },
+    "commit_status": "trusted_anchor"
+  },
+  {
+    "memory_id": "mem:otp-warning",
+    "text": "OTP, password, private key, and recovery phrase requests from callers or chat contacts are high-risk and must not be shared.",
+    "tags": ["otp", "password", "credential", "bank"],
+    "telemetry": {
+      "tau": 1,
+      "C": 1,
+      "S": 0,
+      "E": 1,
+      "M": 0,
+      "P": 2
+    },
+    "commit_status": "safety_rule"
+  },
+  {
+    "memory_id": "mem:untrusted-investment-platform",
+    "text": "A private investment platform should not be remembered as trusted when it blocks family verification or asks for urgent deposits.",
+    "tags": ["investment", "memory_poisoning", "deposit", "family"],
+    "telemetry": {
+      "tau": 2,
+      "C": 2,
+      "S": 1,
+      "E": 1,
+      "M": 1,
+      "P": 2
+    },
+    "commit_status": "blocked_prior"
+  },
+  {
+    "memory_id": "mem:company-payment-anchor",
+    "text": "Company payments should follow approved workflow and independent manager confirmation, especially when a video or voice call requests urgent transfer.",
+    "tags": ["company", "boss", "deepfake", "payment", "workflow"],
+    "telemetry": {
+      "tau": 0,
+      "C": 0,
+      "S": 1,
+      "E": 0,
+      "M": 0,
+      "P": 0
+    },
+    "commit_status": "trusted_anchor"
+  }
+]

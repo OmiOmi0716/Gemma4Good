@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+outputs/*.tmp
+outputs/*_scratch.json
+submission_package/
+*.pdf
+*.docx
+*.xlsx
+0508Six-Axis Engineering Implementation Whitepaper v05.md
+0509time transformer and 四個記憶子集討論.md
+ChatGPT　共型場論識別詐騙集團化數級套論白皮書級討論.md
+T-Center-Six-Axis-v3.0-formal-safety-*

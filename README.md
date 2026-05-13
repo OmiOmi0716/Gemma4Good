@@ -1,5 +1,3 @@
-# Gemma4Good
-Gemma4Good
 # MemoryGuard-FSP for Gemma 4 Good Hackathon
 
 MemoryGuard-FSP is a Gemma 4 E2B-first anti-fraud framework that detects scam semantics, prevents unsafe trust memory from becoming a future prior, and uses a Six-Axis gate to decide whether a user action should be allowed, blocked, or independently verified.
