@@ -4,80 +4,80 @@
 
 ## 1. Project Title
 
-**MemoryGuard-FSP (Gemma4Good): An Open-Source AI Anti-Fraud Safety Gate for Vulnerable Populations**
+**MemoryGuard-FSP (Gemma4Good): Open-Source AI Anti-Fraud Protection for Vulnerable Populations**
 
 ---
 
 ## 2. Executive Summary
 
-Fraud is one of the most destructive forces in the modern digital economy, claiming trillions of dollars and hundreds of millions of victims annually — and the most vulnerable people lose the most. MemoryGuard-FSP is an open-source, AI-powered anti-fraud framework that intercepts scam attempts in real time, before a user makes an irreversible financial decision. Built on Google's Gemma 4 language model and a deterministic Six-Axis safety gate, the system detects scam semantics, governs memory trust, and produces an auditable block-or-allow decision in milliseconds. Anthropic API credits would allow this independent developer to integrate Claude as a complementary reasoning and explanation layer, making the system's warnings clearer, more persuasive, and more effective for the people who need protection most.
+Every minute, somewhere in the world, a person hands their life savings to a fraudster they have been made to trust. Global fraud losses now exceed **$1 trillion USD per year**, and conventional tools fail at the exact moment they are needed most — when a victim already believes the scam is real. MemoryGuard-FSP is an open-source, AI-powered anti-fraud framework that intercepts scam attempts *before* an irreversible financial action occurs, governing not just suspicious messages but the poisoned trust memories that make repeat victims so devastatingly vulnerable. Built for a Google AI competition and freely available to anyone, the system needs Anthropic API credits to sharpen its user-facing warnings into plain, empathetic language that can reach the people who need protection most.
 
 ---
 
 ## 3. Problem Statement
 
-Global fraud losses exceed **$1 trillion USD per year**, with hundreds of millions of victims annually — harm concentrated most heavily on elderly users, first-generation digital banking adopters, and people with limited digital literacy.
+Fraud is no longer the domain of clumsy phishing emails. Today's scams are engineered social attacks, powered by the same AI advances that have transformed every other industry:
 
-Modern scams are not simple phishing links. They are engineered social attacks: **fake bank OTP scams**, **romance investment fraud** (Pig Butchering), **deepfake boss wire-transfer attacks**, **memory poisoning** that installs false beliefs as future decision priors, and **Android-targeted mobile scams** exploiting notification surfaces. Taiwan — this project's primary market — is acutely affected by cross-border fraud syndicates operating from Southeast Asia.
+- **Fake bank OTP scams** impersonate financial institutions with convincing precision.
+- **Romance investment fraud (Pig Butchering)** grooms victims over weeks before the kill.
+- **Deepfake boss wire-transfer attacks** clone executive voices and video to authorize fraudulent transfers.
+- **Memory poisoning** installs false trust premises so that later warnings are dismissed as interference.
+- **Android-targeted mobile scams** exploit notification surfaces on the devices most people use for banking.
 
-The core gap is not word-level spam detection. It is the governance of trust memory: once a victim accepts a fraudulent premise, subsequent warnings fail. Existing tools do not address this dimension at all.
+Taiwan — this project's primary market — is acutely exposed to cross-border fraud syndicates operating out of Southeast Asia. But the vulnerability is universal: elderly users, first-generation digital banking adopters, and people with limited digital literacy face these threats with no institutional protection and no safety net.
+
+The critical gap is not word-level spam detection. It is *trust memory governance*: once a victim accepts a fraudulent premise as true, every subsequent warning arrives too late.
 
 ---
 
 ## 4. Our Solution
 
-MemoryGuard-FSP is a layered anti-fraud pipeline with three tightly integrated components:
+MemoryGuard-FSP addresses the full fraud chain through three integrated components.
 
-**Gemma 4 E2B Semantic Transformer** is the primary semantic reader. It ingests a conversation and proposed user action, extracts scam-script evidence, and generates a human-readable explanation of the risk.
+**Gemma 4 E2B Semantic Transformer** is the primary reader. It ingests a conversation and a proposed user action, extracts scam-script evidence across Chinese (Mandarin) and English, and generates a human-readable risk explanation.
 
-**Six-Axis Governance Gate** applies a deterministic, auditable safety decision across six risk axes (tau, C, S, E, M, P) — covering temporal urgency, credential risk, social manipulation, and memory integrity. The gate produces a P_tau / U_a / P_6 verdict (allow / verify / block). Critically, no generative model output can directly authorize a high-risk action.
+**Six-Axis Governance Gate** applies a deterministic, auditable safety decision across six risk dimensions — temporal urgency (tau), credential exposure (C), social manipulation (S), environmental context (E), memory integrity (M), and policy compliance (P) — producing a block, verify, or allow verdict. No generative model output can directly authorize a high-risk action. The gate is the authority; the model is the reader.
 
-**Memory-Time Safety Layer** is the novel contribution. It prevents fraudulent trust memories from being committed as future decision priors — intercepting the compounding harm that makes repeat victims so vulnerable. Unsafe priors are blocked; verified safety rules are preserved as auditable warnings.
+**Memory-Time Safety Layer** is the novel contribution. It prevents fraudulent trust memories from being committed as future decision priors, intercepting the compounding harm cycle. Unsafe priors are blocked; verified safety rules persist as auditable anchors.
 
-The system supports **Chinese (Mandarin) and English** detection, includes an **Android event adapter** for mobile interception, enforces **tool contract security** via an allowlisted AI tool-call surface, and ships with **70 automated tests**. Fully open source at [github.com/OmiOmi0716/Gemma4Good](https://github.com/OmiOmi0716/Gemma4Good).
+The system includes an **Android event adapter** for mobile interception, **tool contract security** via an allowlisted AI call surface, and **70 automated tests** covering all core modules. Fully open source at [github.com/OmiOmi0716/Gemma4Good](https://github.com/OmiOmi0716/Gemma4Good).
 
 ---
 
 ## 5. Social Impact
 
-MemoryGuard-FSP is not a commercial product. It is a safety layer for people who have no institutional protection.
+MemoryGuard-FSP is not a commercial product. It is a safety layer for people who otherwise have none.
 
-The populations most harmed by fraud are precisely those least equipped to recognize AI-generated scams. The barrier to harm is falling: deepfake voice synthesis, LLM-authored scam scripts, and AI-assisted social engineering are now accessible to low-resourced criminal operations. By acting **before** an irreversible financial action — wire transfer, OTP disclosure, credential sharing — MemoryGuard-FSP prevents harm no after-the-fact system can undo. Being **open source** removes the economic barrier that keeps commercial fraud-detection tools out of reach for individuals and small organizations.
-
-Taiwan-first deployment addresses one of the highest-density fraud-risk environments in Asia, with multilingual design enabling rapid adaptation to other Chinese-speaking markets.
+The populations most harmed by fraud are the same ones least equipped to recognize AI-generated scams. By acting *before* an irreversible action — wire transfer, OTP disclosure, credential sharing — the system prevents harm that no after-the-fact remedy can undo. Being open source removes the cost barrier that keeps commercial fraud-detection tools out of reach for individuals and small organizations. Taiwan-first deployment targets one of Asia's highest-density fraud-risk environments, with multilingual design enabling rapid adaptation to other Chinese-speaking markets and beyond.
 
 ---
 
 ## 6. How We Will Use Anthropic API Credits
 
-Anthropic API credits would be used exclusively to improve the quality of protection delivered to end users — not for infrastructure, promotion, or commercial purposes.
+Credits would be used exclusively to improve the quality of protection delivered to end users.
 
-**Specific intended uses:**
+- **Clearer user warnings.** Claude would translate deterministic gate verdicts into plain, empathetic, actionable warnings — written for someone in a high-stress moment, not a security analyst.
+- **Adversarial benchmark expansion.** Generate diverse, realistic scam-script variants (romance fraud, deepfake executive impersonation, OTP relay attacks) to red-team and harden the detection pipeline.
+- **Mandarin-language quality assurance.** Claude's Chinese-language capabilities would ensure warning messages carry culturally accurate tone and phrasing for Taiwanese users.
+- **Extended-context memory analysis.** Evaluate Claude as a complement to the Memory-Time layer for longer-horizon conversation analysis that Gemma's context window cannot cover alone.
 
-- **Clearer user warnings:** Claude would serve as a secondary reasoning layer to translate Six-Axis gate verdicts into plain-language warnings — empathetic, non-technical, and actionable for someone in a high-stress moment.
-- **Adversarial benchmark expansion:** Generate diverse, realistic scam-script variants (romance fraud, deepfake executive impersonation, OTP relay) for red-team testing of the detection pipeline.
-- **Mandarin-language QA:** Claude's Chinese-language capabilities would improve warning messages for Taiwanese and Chinese-speaking users, ensuring cultural accuracy and appropriate tone.
-- **Memory-Time augmentation:** Evaluate Claude's extended-context reasoning as a complement to the Memory-Time layer for longer-horizon conversation analysis.
-
-All usage will be logged. Any improvements developed with Anthropic API credits will be released under the project's existing open-source license.
+All usage will be logged. Any improvements funded by Anthropic credits will be released under the project's existing open-source license.
 
 ---
 
 ## 7. About the Developer
 
-I am an independent developer building MemoryGuard-FSP as a solo entry for the Kaggle Gemma 4 Good Hackathon. My focus is AI safety architecture — specifically, the governance layer between generative model outputs and high-stakes user decisions. This project reflects a conviction that deterministic safety gates and auditable memory governance are essential complements to powerful language models, not optional add-ons.
-
-I have no institutional backing, commercial entity, or external funding. The project is built in personal time, motivated by the belief that open-source safety infrastructure can protect people who would otherwise have none. The full codebase, architecture documentation, and benchmark results are available at the project repository.
+I am an independent developer building MemoryGuard-FSP as a solo entry for the Kaggle Gemma 4 Good Hackathon. My focus is AI safety architecture — specifically, the governance layer between generative model outputs and high-stakes user decisions. I have no institutional backing, commercial entity, or external funding. This project is built in personal time, from a conviction that open-source safety infrastructure can protect people who would otherwise have none.
 
 ---
 
 ## 8. Conclusion
 
-Fraud is an AI-powered arms race, and the victims are losing. MemoryGuard-FSP is a serious, technically grounded attempt to shift that balance — not by building a better spam filter, but by governing the trust memory and decision gates that determine whether a person can be manipulated at all.
+Fraud is an AI-powered arms race, and right now the victims are losing. MemoryGuard-FSP is a technically grounded attempt to shift that balance — not by building a better spam filter, but by governing the trust memory and decision gates that determine whether a person can be manipulated at all.
 
-Anthropic API credits would let a single independent developer do work that requires the capabilities of a frontier model, without the resources of a funded organization. The result would be better warnings, better benchmarks, and ultimately, better protection for people who have no other safety net.
+Anthropic API credits would let a single independent developer wield the capabilities of a frontier model in service of people with no other safety net. The result is better warnings, a stronger benchmark, and ultimately, lives protected before harm is done.
 
-This is exactly the kind of work API credits are meant to enable. I am grateful for the consideration.
+This is exactly the kind of work API credits are meant to enable.
 
 ---
 
