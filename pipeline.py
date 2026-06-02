@@ -14,8 +14,8 @@ from .tool_contract import tool_contract_summary
 from .utils import load_json, sha256_json
 
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_MEMORY_BANK_PATH = PROJECT_ROOT / "data" / "memory_bank.json"
+PROJECT_ROOT = Path(__file__).resolve().parent
+DEFAULT_MEMORY_BANK_PATH = PROJECT_ROOT / "memory_bank.json"
 
 
 def load_cases(path: str | Path) -> List[FraudCase]:
